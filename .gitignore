@@ -1,0 +1,11 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / RPG Maker local artifacts
+node_modules/
+npm-debug.log*
+yarn-error.log*
+save/
